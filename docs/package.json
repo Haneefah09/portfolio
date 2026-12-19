@@ -1,0 +1,13 @@
+{
+  "name": "portfolio-ngcx",
+  "version": "1.0.0",
+  "description": "Haneefah Musa's portfolio website",
+  "type": "module",
+  "scripts": {
+    "build": "node build.js"
+  },
+  "devDependencies": {},
+  "dependencies": {
+    "@vercel/analytics": "^1.1.1"
+  }
+}
